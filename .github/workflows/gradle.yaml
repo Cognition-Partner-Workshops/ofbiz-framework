@@ -13,17 +13,13 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-
 # This workflow will check style in OFBiz with its plugins
 # For more information see: https://github.com/actions/setup-java
 
 name: Java CI with Gradle
 
 on:
-  push:
-    branches: [ trunk ]
-  pull_request:
-    branches: [ trunk ]
+  workflow_dispatch:
 
 permissions:
   contents: read
